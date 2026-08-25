@@ -8,7 +8,6 @@ export default function ThreadList() {
   });
 
   if (isPending) return <p>Loading threads…</p>;
-
   if (isError) return <p className="err">Error: {error.message}</p>;
 
   return (
